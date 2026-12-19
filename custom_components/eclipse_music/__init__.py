@@ -6,7 +6,7 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import Platform
 from homeassistant.core import HomeAssistant
 
-from .const import DOMAIN
+from .custom_components.eclipse_music.const import DOMAIN
 
 PLATFORMS: list[Platform] = [Platform.MEDIA_PLAYER]
 
